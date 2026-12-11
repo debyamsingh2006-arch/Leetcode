@@ -47,6 +47,7 @@
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/debyamsingh2006-arch/Leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1486-xor-operation-in-an-array](https://github.com/debyamsingh2006-arch/Leetcode/tree/master/1486-xor-operation-in-an-array) |
 | [1512-number-of-good-pairs](https://github.com/debyamsingh2006-arch/Leetcode/tree/master/1512-number-of-good-pairs) |
+| [1518-water-bottles](https://github.com/debyamsingh2006-arch/Leetcode/tree/master/1518-water-bottles) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/debyamsingh2006-arch/Leetcode/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [1716-calculate-money-in-leetcode-bank](https://github.com/debyamsingh2006-arch/Leetcode/tree/master/1716-calculate-money-in-leetcode-bank) |
 | [1742-maximum-number-of-balls-in-a-box](https://github.com/debyamsingh2006-arch/Leetcode/tree/master/1742-maximum-number-of-balls-in-a-box) |
@@ -77,6 +78,7 @@
 | [0682-baseball-game](https://github.com/debyamsingh2006-arch/Leetcode/tree/master/0682-baseball-game) |
 | [0832-flipping-an-image](https://github.com/debyamsingh2006-arch/Leetcode/tree/master/0832-flipping-an-image) |
 | [1103-distribute-candies-to-people](https://github.com/debyamsingh2006-arch/Leetcode/tree/master/1103-distribute-candies-to-people) |
+| [1518-water-bottles](https://github.com/debyamsingh2006-arch/Leetcode/tree/master/1518-water-bottles) |
 | [1929-concatenation-of-array](https://github.com/debyamsingh2006-arch/Leetcode/tree/master/1929-concatenation-of-array) |
 | [2295-replace-elements-in-an-array](https://github.com/debyamsingh2006-arch/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [3477-fruits-into-baskets-ii](https://github.com/debyamsingh2006-arch/Leetcode/tree/master/3477-fruits-into-baskets-ii) |
