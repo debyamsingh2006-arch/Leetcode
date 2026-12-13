@@ -335,6 +335,7 @@
 | [0541-reverse-string-ii](https://github.com/debyamsingh2006-arch/Leetcode/tree/master/0541-reverse-string-ii) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/debyamsingh2006-arch/Leetcode/tree/master/0884-uncommon-words-from-two-sentences) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/debyamsingh2006-arch/Leetcode/tree/master/1684-count-the-number-of-consistent-strings) |
+| [1844-replace-all-digits-with-characters](https://github.com/debyamsingh2006-arch/Leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [3498-reverse-degree-of-a-string](https://github.com/debyamsingh2006-arch/Leetcode/tree/master/3498-reverse-degree-of-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/debyamsingh2006-arch/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Prefix Sum
