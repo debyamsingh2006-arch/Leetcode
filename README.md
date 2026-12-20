@@ -289,6 +289,7 @@
 | [1684-count-the-number-of-consistent-strings](https://github.com/debyamsingh2006-arch/Leetcode/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1742-maximum-number-of-balls-in-a-box](https://github.com/debyamsingh2006-arch/Leetcode/tree/master/1742-maximum-number-of-balls-in-a-box) |
 | [1748-sum-of-unique-elements](https://github.com/debyamsingh2006-arch/Leetcode/tree/master/1748-sum-of-unique-elements) |
+| [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/debyamsingh2006-arch/Leetcode/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/debyamsingh2006-arch/Leetcode/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2295-replace-elements-in-an-array](https://github.com/debyamsingh2006-arch/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2540-minimum-common-value](https://github.com/debyamsingh2006-arch/Leetcode/tree/master/2540-minimum-common-value) |
@@ -347,6 +348,7 @@
 | [1684-count-the-number-of-consistent-strings](https://github.com/debyamsingh2006-arch/Leetcode/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1844-replace-all-digits-with-characters](https://github.com/debyamsingh2006-arch/Leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [1903-largest-odd-number-in-string](https://github.com/debyamsingh2006-arch/Leetcode/tree/master/1903-largest-odd-number-in-string) |
+| [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/debyamsingh2006-arch/Leetcode/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/debyamsingh2006-arch/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3498-reverse-degree-of-a-string](https://github.com/debyamsingh2006-arch/Leetcode/tree/master/3498-reverse-degree-of-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/debyamsingh2006-arch/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
@@ -393,6 +395,7 @@
 | [1684-count-the-number-of-consistent-strings](https://github.com/debyamsingh2006-arch/Leetcode/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1742-maximum-number-of-balls-in-a-box](https://github.com/debyamsingh2006-arch/Leetcode/tree/master/1742-maximum-number-of-balls-in-a-box) |
 | [1748-sum-of-unique-elements](https://github.com/debyamsingh2006-arch/Leetcode/tree/master/1748-sum-of-unique-elements) |
+| [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/debyamsingh2006-arch/Leetcode/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/debyamsingh2006-arch/Leetcode/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/debyamsingh2006-arch/Leetcode/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/debyamsingh2006-arch/Leetcode/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
