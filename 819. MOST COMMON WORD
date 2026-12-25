@@ -1,0 +1,46 @@
+#include <string>
+#include <vector>
+#include <unordered_set>
+#include <unordered_map>
+#include <cctype>
+
+using namespace std;
+
+class Solution {
+public:
+    string mostCommonWord(string paragraph, vector<string>& banned) {
+        // Store banned words in a hash set for O(1) lookup
+        unordered_set<string> bannedSet(banned.begin(), banned.end());
+        unordered_map<string, int> freq;
+        
+        string mostCommon = "";
+        int maxFreq = 0;
+        int n = paragraph.length();
+        
+        for (int i = 0; i < n; ) {
+            // Skip punctuation and spaces
+            if (!isalpha(paragraph[i])) {
+                i++;
+                continue;
+            }
+            
+            // Extract the word and convert to lowercase
+            string word = "";
+            while (i < n && isalpha(paragraph[i])) {
+                word += tolower(paragraph[i]);
+                i++;
+            }
+            
+            // Count frequency if not banned, and update maximum
+            if (bannedSet.find(word) == bannedSet.end()) {
+                freq[word]++;
+                if (freq[word] > maxFreq) {
+                    maxFreq = freq[word];
+                    mostCommon = word;
+                }
+            }
+        }
+        
+        return mostCommon;
+    }
+};
