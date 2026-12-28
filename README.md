@@ -212,6 +212,7 @@
 | [0682-baseball-game](https://github.com/debyamsingh2006-arch/Leetcode/tree/master/0682-baseball-game) |
 | [0697-degree-of-an-array](https://github.com/debyamsingh2006-arch/Leetcode/tree/master/0697-degree-of-an-array) |
 | [0704-binary-search](https://github.com/debyamsingh2006-arch/Leetcode/tree/master/0704-binary-search) |
+| [0724-find-pivot-index](https://github.com/debyamsingh2006-arch/Leetcode/tree/master/0724-find-pivot-index) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/debyamsingh2006-arch/Leetcode/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0806-number-of-lines-to-write-string](https://github.com/debyamsingh2006-arch/Leetcode/tree/master/0806-number-of-lines-to-write-string) |
 | [0832-flipping-an-image](https://github.com/debyamsingh2006-arch/Leetcode/tree/master/0832-flipping-an-image) |
@@ -363,6 +364,7 @@
 ## Prefix Sum
 |  |
 | ------- |
+| [0724-find-pivot-index](https://github.com/debyamsingh2006-arch/Leetcode/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/debyamsingh2006-arch/Leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [2256-minimum-average-difference](https://github.com/debyamsingh2006-arch/Leetcode/tree/master/2256-minimum-average-difference) |
 | [3903-smallest-stable-index-i](https://github.com/debyamsingh2006-arch/Leetcode/tree/master/3903-smallest-stable-index-i) |
