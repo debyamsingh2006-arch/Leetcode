@@ -353,6 +353,7 @@
 | [0412-fizz-buzz](https://github.com/debyamsingh2006-arch/Leetcode/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/debyamsingh2006-arch/Leetcode/tree/master/0415-add-strings) |
 | [0541-reverse-string-ii](https://github.com/debyamsingh2006-arch/Leetcode/tree/master/0541-reverse-string-ii) |
+| [0796-rotate-string](https://github.com/debyamsingh2006-arch/Leetcode/tree/master/0796-rotate-string) |
 | [0806-number-of-lines-to-write-string](https://github.com/debyamsingh2006-arch/Leetcode/tree/master/0806-number-of-lines-to-write-string) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/debyamsingh2006-arch/Leetcode/tree/master/0884-uncommon-words-from-two-sentences) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/debyamsingh2006-arch/Leetcode/tree/master/1684-count-the-number-of-consistent-strings) |
@@ -565,4 +566,8 @@
 |  |
 | ------- |
 | [0976-largest-perimeter-triangle](https://github.com/debyamsingh2006-arch/Leetcode/tree/master/0976-largest-perimeter-triangle) |
+## String Matching
+|  |
+| ------- |
+| [0796-rotate-string](https://github.com/debyamsingh2006-arch/Leetcode/tree/master/0796-rotate-string) |
 <!---LeetCode Topics End-->
