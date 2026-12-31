@@ -570,4 +570,8 @@
 |  |
 | ------- |
 | [0796-rotate-string](https://github.com/debyamsingh2006-arch/Leetcode/tree/master/0796-rotate-string) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/debyamsingh2006-arch/Leetcode/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
